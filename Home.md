@@ -1,0 +1,1 @@
+So, I figure if my dotfiles are life, I may as well turn on the wiki and use it as a personal wiki, right?
